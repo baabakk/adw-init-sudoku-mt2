@@ -1,0 +1,6 @@
+{
+  "name": "@init-sudoku-mt2/contracts",
+  "version": "0.0.0",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}
